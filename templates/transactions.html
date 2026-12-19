@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<div class="page-head"><div><h1>Transaction history</h1><p class="muted">All activity for account {{ current_user.account.account_number }}.</p></div><a class="btn secondary" href="{{ url_for('statement') }}">Download CSV</a></div>{% include "_transaction_table.html" %}{% endblock %}
